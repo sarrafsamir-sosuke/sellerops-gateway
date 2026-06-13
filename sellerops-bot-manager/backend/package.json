@@ -1,0 +1,26 @@
+{
+  "name": "sellerops-bot-manager-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend local da V1 do SellerOps Bot Manager.",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "bot": "node src/bot.js",
+    "worker": "node src/worker.js",
+    "seed": "node src/seed.js",
+    "migrate": "node src/migrate.js",
+    "check": "node --check src/server.js && node --check src/bot.js && node --check src/seed.js && node --check src/worker.js && node --check src/e2e.js",
+    "test:e2e": "node src/e2e.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "telegraf": "^4.16.3"
+  }
+}
